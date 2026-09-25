@@ -1,0 +1,175 @@
+{
+  "source": "data/processed_data/test.csv",
+  "source_sha256": "25c0e4b060527f001c45582ba5f6ca3bf2b7e93fa094b3705be0558400e7fba1",
+  "pool_rows": 1993,
+  "pool_label_counts": [
+    537,
+    495,
+    473,
+    488
+  ],
+  "train_and_validation_sample_and_composition_overlap": 0,
+  "seed": 2027,
+  "rows_per_test": 800,
+  "note": "All files are subsets of the same held-out test.csv; they can overlap with one another and are not independent test cohorts. Category shifts use true labels only for offline evaluation. The original 20,000-row pool was target-stratified, so test_1 is a balanced held-out scenario rather than a natural-source distribution.",
+  "tests": [
+    {
+      "file": "test_1.csv",
+      "distribution": "balanced",
+      "target_percentages_by_label_class": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "rows": 800,
+      "label_counts": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "composition_groups": 799,
+      "sha256": "def72dfc837f8cb8463dce9c45c12a3e63779a587715461522565d22e9236877"
+    },
+    {
+      "file": "test_2.csv",
+      "distribution": "class_0_dominant",
+      "target_percentages_by_label_class": [
+        55,
+        15,
+        15,
+        15
+      ],
+      "rows": 800,
+      "label_counts": [
+        440,
+        120,
+        120,
+        120
+      ],
+      "composition_groups": 796,
+      "sha256": "2c17c4bcf94d7efd69430e99ba65bcc75866c38bf98a75bdc96fc7e32cf45274"
+    },
+    {
+      "file": "test_3.csv",
+      "distribution": "class_1_dominant",
+      "target_percentages_by_label_class": [
+        15,
+        55,
+        15,
+        15
+      ],
+      "rows": 800,
+      "label_counts": [
+        120,
+        440,
+        120,
+        120
+      ],
+      "composition_groups": 796,
+      "sha256": "c65f6f37f3c41aafd156994be6ed97897ac5bacf820a9e7b90479d49e928278d"
+    },
+    {
+      "file": "test_4.csv",
+      "distribution": "class_2_dominant",
+      "target_percentages_by_label_class": [
+        15,
+        15,
+        55,
+        15
+      ],
+      "rows": 800,
+      "label_counts": [
+        120,
+        120,
+        440,
+        120
+      ],
+      "composition_groups": 797,
+      "sha256": "9882253a096d7333d08f7fa1bed03e3974f24999fac3bda6870e4c061b5652ee"
+    },
+    {
+      "file": "test_5.csv",
+      "distribution": "class_3_dominant",
+      "target_percentages_by_label_class": [
+        15,
+        15,
+        15,
+        55
+      ],
+      "rows": 800,
+      "label_counts": [
+        120,
+        120,
+        120,
+        440
+      ],
+      "composition_groups": 798,
+      "sha256": "7b68b8bb10ddf573d930a331a0c0ee3d0ac0ce3dc15ff59752074953a0c16780"
+    },
+    {
+      "file": "test_6.csv",
+      "distribution": "extreme_classes_dominant",
+      "target_percentages_by_label_class": [
+        40,
+        10,
+        10,
+        40
+      ],
+      "rows": 800,
+      "label_counts": [
+        320,
+        80,
+        80,
+        320
+      ],
+      "composition_groups": 800,
+      "sha256": "e0b725faf469827250adbe7b569303c8b4adfed2c544818c220cb2e4a1d3b285"
+    }
+  ],
+  "pairwise_sample_overlap": {
+    "test_1.csv": {
+      "test_2.csv": 560,
+      "test_3.csv": 560,
+      "test_4.csv": 560,
+      "test_5.csv": 560,
+      "test_6.csv": 560
+    },
+    "test_2.csv": {
+      "test_1.csv": 560,
+      "test_3.csv": 480,
+      "test_4.csv": 480,
+      "test_5.csv": 480,
+      "test_6.csv": 600
+    },
+    "test_3.csv": {
+      "test_1.csv": 560,
+      "test_2.csv": 480,
+      "test_4.csv": 480,
+      "test_5.csv": 480,
+      "test_6.csv": 400
+    },
+    "test_4.csv": {
+      "test_1.csv": 560,
+      "test_2.csv": 480,
+      "test_3.csv": 480,
+      "test_5.csv": 480,
+      "test_6.csv": 400
+    },
+    "test_5.csv": {
+      "test_1.csv": 560,
+      "test_2.csv": 480,
+      "test_3.csv": 480,
+      "test_4.csv": 480,
+      "test_6.csv": 600
+    },
+    "test_6.csv": {
+      "test_1.csv": 560,
+      "test_2.csv": 600,
+      "test_3.csv": 400,
+      "test_4.csv": 400,
+      "test_5.csv": 600
+    }
+  }
+}

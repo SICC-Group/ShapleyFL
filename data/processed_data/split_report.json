@@ -1,0 +1,151 @@
+{
+  "config": {
+    "seed": 42,
+    "max_rows": 20000,
+    "clients": 4,
+    "label_classes": 4,
+    "val_fraction_groups": 0.1,
+    "test_fraction_groups": 0.1,
+    "dominant_fraction": 0.55
+  },
+  "source": {
+    "rows": 313842,
+    "valid_rows": 313842,
+    "missing_values": {
+      "immutable_id": 0,
+      "chemical_formula_reduced": 0,
+      "formation_energy_per_atom": 0,
+      "nsites": 0,
+      "nelements": 0,
+      "nperiodic_dimensions": 0,
+      "energy": 0,
+      "total_magnetization": 2375,
+      "dos_ef": 9115,
+      "cross_compatibility": 0
+    },
+    "target_quantiles": [
+      -4.25240893025,
+      -2.78202178125,
+      -1.2906900831249999
+    ],
+    "target_min": -14.02514589,
+    "target_max": 30.9576,
+    "sha256": "2a3df95f00751d023a38ad0cf05763a7d10e1261e30b82aacce18fcc672bf7bd"
+  },
+  "selection": {
+    "selected_rows": 20000,
+    "selected_ids_are_unique": true
+  },
+  "splits": {
+    "train": {
+      "rows": 16006,
+      "composition_groups": 15812,
+      "label_counts": [
+        4002,
+        4002,
+        4001,
+        4001
+      ]
+    },
+    "val": {
+      "rows": 2001,
+      "composition_groups": 1977,
+      "label_counts": [
+        493,
+        509,
+        493,
+        506
+      ]
+    },
+    "test": {
+      "rows": 1993,
+      "composition_groups": 1977,
+      "label_counts": [
+        537,
+        495,
+        473,
+        488
+      ]
+    }
+  },
+  "allocations": {
+    "iid": {
+      "target_class_by_client_counts": [
+        [
+          1001,
+          1001,
+          1000,
+          1000
+        ],
+        [
+          1001,
+          1001,
+          1000,
+          1000
+        ],
+        [
+          1001,
+          1000,
+          1000,
+          1000
+        ],
+        [
+          1001,
+          1000,
+          1000,
+          1000
+        ]
+      ],
+      "client_totals": [
+        4004,
+        4002,
+        4000,
+        4000
+      ],
+      "dominant_fraction": null
+    },
+    "non_iid_label": {
+      "target_class_by_client_counts": [
+        [
+          2201,
+          601,
+          600,
+          600
+        ],
+        [
+          601,
+          2201,
+          600,
+          600
+        ],
+        [
+          600,
+          600,
+          2201,
+          600
+        ],
+        [
+          600,
+          600,
+          600,
+          2201
+        ]
+      ],
+      "client_totals": [
+        4002,
+        4002,
+        4001,
+        4001
+      ],
+      "dominant_fraction": 0.55
+    }
+  },
+  "checks": {
+    "composition_split_overlap": 0,
+    "all_rows_assigned_once_per_mode": true,
+    "preprocessing_fit_on_train_only": true,
+    "target_is_continuous_regression": true,
+    "target_not_used_as_feature": true,
+    "finite_output": true
+  }
+}

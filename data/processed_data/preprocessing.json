@@ -1,0 +1,77 @@
+{
+  "feature_columns": [
+    "nsites",
+    "nelements",
+    "energy",
+    "total_magnetization",
+    "dos_ef"
+  ],
+  "numeric_source_columns": [
+    "nsites",
+    "nelements",
+    "nperiodic_dimensions",
+    "energy",
+    "total_magnetization",
+    "dos_ef",
+    "cross_compatibility"
+  ],
+  "constant_numeric_columns": [
+    "nperiodic_dimensions",
+    "cross_compatibility"
+  ],
+  "target_column": "formation_energy_per_atom",
+  "metadata_columns": [
+    "sample_id",
+    "immutable_id",
+    "formula",
+    "composition_group",
+    "formation_energy_per_atom",
+    "label_class"
+  ],
+  "csv_features_are_standardized": true,
+  "target_is_not_standardized": true,
+  "fit_split": "train",
+  "selected_rows": 20000,
+  "selection_per_global_target_quartile": 5000,
+  "imputation_medians": {
+    "nsites": 6.0,
+    "nelements": 3.0,
+    "nperiodic_dimensions": 3.0,
+    "energy": -33.85599447,
+    "total_magnetization": 4.1e-06,
+    "dos_ef": 4.2743335,
+    "cross_compatibility": 1.0
+  },
+  "feature_mean": [
+    9.676246407597151,
+    3.315631638135699,
+    -52.591053085962145,
+    1.5976744818130701,
+    6.167909285573304
+  ],
+  "feature_scale": [
+    10.515526767193535,
+    0.6857754386652742,
+    64.92591461351945,
+    5.36518477300587,
+    7.634634419111565
+  ],
+  "sampling_partitions": {
+    "iid": {
+      "group_column": "label_class",
+      "classes": 4
+    },
+    "non_iid_label": {
+      "group_column": "label_class",
+      "classes": 4
+    }
+  },
+  "label_class_definition": "Training target sorted ascending and split into four equal-sized blocks; holdouts use training boundaries",
+  "label_class_boundaries": [
+    -4.238405471309524,
+    -2.7704316828333333,
+    -1.2885424137500006
+  ],
+  "target_mean_train": -2.7986723611728497,
+  "target_std_train_ddof0": 2.3539850855334437
+}
